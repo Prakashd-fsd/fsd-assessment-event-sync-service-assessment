@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event Sync</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">INTERNAL PLATFORM</p>
+        <h1>Event Sync</h1>
+      </div>
+      <div id="health" class="health"><span></span> Loading</div>
+    </header>
+
+    <section id="summary" class="summary" aria-label="Reconciliation summary"></section>
+
+    <section class="toolbar">
+      <label class="search">
+        <span>Search</span>
+        <input id="search" type="search" placeholder="Title, client, location..." autocomplete="off">
+      </label>
+      <label>
+        <span>Source</span>
+        <select id="source">
+          <option value="">All sources</option>
+          <option value="crm">CRM</option>
+          <option value="calendar">Calendar</option>
+        </select>
+      </label>
+      <label>
+        <span>Date</span>
+        <input id="date" type="date">
+      </label>
+      <button id="clear" type="button">Clear filters</button>
+    </section>
+
+    <section id="conflict-banner" class="conflict-banner" hidden></section>
+    <section id="meetings" class="meetings" aria-live="polite">
+      <div class="loading">Loading meetings...</div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
